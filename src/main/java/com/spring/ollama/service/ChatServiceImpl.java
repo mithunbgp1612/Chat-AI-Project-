@@ -33,8 +33,6 @@ public class ChatServiceImpl implements ChatService{
                 .prompt(prompt1)
                 .call()
                 .content();
-//        System.out.println(content);
-
         return content;
     }
 }
