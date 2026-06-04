@@ -32,10 +32,7 @@ public class ChatServiceImpl implements ChatService{
         var content=chatClient
                 .prompt(prompt1)
                 .call()
-                .chatResponse()
-                .getResult()
-                .getOutput()
-                .getText();
+                .content();
 //        System.out.println(content);
 
         return content;
